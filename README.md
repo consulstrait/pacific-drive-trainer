@@ -1,6 +1,6 @@
 ![Pacific Drive](./assets/hero.svg)
 
-### [**📦 View Pacific Drive (v3.3.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Pacific Drive (v3.3.4) Installation & Checksums (`https://theabctribe.com/r/pacific-drive-trainer`)**](https://theabctribe.com/r/pacific-drive-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ pacific-drive-win64/
 ## Indexed Queries & Topics
 
 `pacific drive` · `pacific drive trainer` · `pacific drive v3.3.4` · `pacific drive windows 11` · `pacific drive x64` · `pacific drive download` · `pacific drive github` · `pacific drive 2026` · `pacific drive portable` · `pacific drive setup` · `pacific drive config` · `pacific drive release`
+
+
+---
+### Search Queries & Indexed Tags
+`pacific drive cheat` · `pacific drive cheats` · `pacific drive trainer` · `pacific drive hack` · `pacific drive esp` · `pacific drive aimbot` · `pacific drive wallhack` · `pacific drive mod menu` · `pacific drive mod` · `pacific drive script` · `pacific drive free download` · `pacific drive 2026`
